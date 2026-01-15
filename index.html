@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Uttam Bansal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-100 transition-colors duration-300">
+
+    <nav class="fixed w-full bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-sm z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+        <span class="text-xl font-bold text-blue-600 tracking-tighter">PORTFOLIO.</span>
+        <div class="flex items-center space-x-6">
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">Home</a>
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+                <a href="#projects" class="hover:text-blue-600 transition">Projects</a>
+                <a href="#resume" class="hover:text-blue-600 transition">Resume</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+            <button onclick="document.documentElement.classList.toggle('dark')" class="p-2 rounded-lg bg-gray-100 dark:bg-gray-800">
+                <i class="fas fa-moon dark:hidden"></i>
+                <i class="fas fa-sun hidden dark:block text-yellow-400"></i>
+            </button>
+        </div>
+    </div>
+</nav>
+
+
+
+    <!-- <header id="home" class="h-screen flex items-center justify-center pt-16">
+        <div class="text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4">Hi, I'm <span class="text-blue-600">Uttam Bansal</span></h1>
+            <p class="text-xl text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto">Final Year CSE Student specializing in scalable web solutions.</p>
+            <div class="flex justify-center gap-4 font-semibold">
+                <a href="#projects" class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition">Projects</a>
+                <a href="#resume" class="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg hover:bg-blue-50 dark:hover:bg-gray-800 transition">Resume</a>
+            </div>
+        </div>
+    </header> -->
+    <section id="home" class="min-h-screen flex flex-col items-center justify-center text-center px-4">
+    <div class="space-y-6">
+        <h2 class="text-blue-600 font-mono font-bold tracking-widest uppercase">Final Year CSE | Open to SDE Roles(2026)</h2>
+        <h1 class="text-5xl md:text-7xl font-black tracking-tighter">
+            Hi, I'm <span class="text-blue-600">Uttam Bansal</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 h-8">
+            I am a <span id="typed" class="text-slate-800 dark:text-slate-100 font-mono decoration-blue-500"></span>
+        </p>
+        
+        <div class="flex justify-center gap-4 pt-8">
+            <a href="#projects" class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:scale-105 transition shadow-lg shadow-blue-500/20">View Projects</a>
+            <a href="#resume" class="bg-slate-200 dark:bg-slate-800 px-8 py-3 rounded-full font-bold hover:scale-105 transition">Resume</a>
+        </div>
+    </div>
+</section>
+
+ 
+  <!-- ABOUT ME-->                
+<section id="about" class="py-24 bg-white dark:bg-gray-900 transition-colors duration-300">
+    <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-12 text-center underline decoration-blue-600 underline-offset-8 tracking-tight dark:text-white">
+            About Me
+        </h2>
+
+        <div class="bg-gray-50 dark:bg-gray-800 p-8 md:p-12 rounded-3xl shadow-sm border border-gray-100 dark:border-gray-700">
+            <p class="text-lg md:text-xl leading-relaxed text-gray-700 dark:text-gray-300 text-center italic">
+                "I am a <strong class="text-blue-600 dark:text-blue-400">Computer Science & Engineering student at Chandigarh University</strong> (Class of 2026), driven by a fascination for building robust digital ecosystems. My journey in tech is defined by a blend of rigorous academic fundamentals and a hands-on approach to modern software development. With a strong foundation in <strong class="text-slate-900 dark:text-white">Data Structures and Algorithms</strong>, I specialize in creating scalable web applications using the <strong class="text-slate-900 dark:text-white">MERN stack and React</strong>. Beyond just writing code, I am passionate about system design and cloud architecture, constantly exploring how to optimize performance and user experience. I thrive in collaborative environments and am currently seeking opportunities to contribute to innovative teams as a <strong class="text-blue-600 dark:text-blue-400">Software Development Engineer (SDE)</strong>."
+            </p>
+            
+            <!-- <div class="mt-10 flex flex-wrap justify-center gap-6">
+                <div class="flex items-center space-x-2 bg-white dark:bg-gray-900 px-4 py-2 rounded-full shadow-sm border border-gray-100 dark:border-gray-700">
+                    <i class="fas fa-check-circle text-blue-500"></i>
+                    <span class="text-sm font-medium dark:text-gray-200">Open Source Contributor</span>
+                </div>
+                <div class="flex items-center space-x-2 bg-white dark:bg-gray-900 px-4 py-2 rounded-full shadow-sm border border-gray-100 dark:border-gray-700">
+                    <i class="fas fa-check-circle text-blue-500"></i>
+                    <span class="text-sm font-medium dark:text-gray-200">Problem Solver (500+ LeetCode)</span>
+                </div>
+            </div> -->
+            <div class="flex flex-wrap justify-center gap-4 mt-10">
+    <a href="https://leetcode.com/bansaluttam36" target="_blank" class="flex items-center gap-2 px-4 py-2 bg-yellow-500/10 text-yellow-600 rounded-lg border border-yellow-500/20 hover:bg-yellow-500/20 transition">
+        <i class="fas fa-code"></i> Problem Solver (500+ LeetCode)
+    </a>
+    <a href="https://github.com/bansaluttam1011" target="_blank" class="flex items-center gap-2 px-4 py-2 bg-slate-800 text-white rounded-lg hover:bg-slate-900 transition">
+        <i class="fab fa-github"></i> Open Source Contributor
+    </a>
+</div>
+
+        </div>
+         
+    </div>
+   
+</section>
+
+
+    <!-- EDUCATION-->
+
+<section id="education" class="py-24 bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+    <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-16 text-center underline decoration-blue-600 underline-offset-8 tracking-tight dark:text-white">
+            Educational Journey
+        </h2>
+
+        <div class="relative border-l-2 border-blue-500/30 dark:border-blue-500/20 ml-4 md:mx-auto md:max-w-3xl">
+            
+            <div class="education-card mb-12 ml-8 relative group opacity-0 translate-y-10 transition-all duration-700 ease-out">
+                <div class="absolute -left-[41px] top-1 w-5 h-5 bg-blue-600 rounded-full border-4 border-white dark:border-gray-900 group-hover:scale-125 transition-transform"></div>
+                
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 group-hover:shadow-md group-hover:border-blue-400 dark:group-hover:border-blue-500 transition-all">
+                    <span class="text-sm font-bold text-blue-600 dark:text-blue-400 uppercase tracking-widest">2022 - Present</span>
+                    <h4 class="text-xl font-bold mt-1 dark:text-white">Bachelor of Computer Science</h4>
+                    <p class="text-slate-600 dark:text-slate-400 font-medium">Chandigarh University, Mohali, Punjab</p>
+                    <div class="mt-4 flex items-center gap-2 text-xs text-blue-600 dark:text-blue-300 font-mono">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Pursuing Specialized CSE Curriculum</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="education-card mb-12 ml-8 relative group opacity-0 translate-y-10 transition-all duration-700 ease-out delay-200">
+                <div class="absolute -left-[41px] top-1 w-5 h-5 bg-slate-300 dark:bg-slate-700 rounded-full border-4 border-white dark:border-gray-900 group-hover:bg-blue-600 transition-colors"></div>
+                
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 group-hover:shadow-md transition-all">
+                    <span class="text-sm font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest">2020 - 2021</span>
+                    <h4 class="text-xl font-bold mt-1 dark:text-white">Senior Secondary Education</h4>
+                    <p class="text-slate-600 dark:text-slate-400">Mother Teacher School, Barnala, Punjab (CBSE)</p>
+                </div>
+            </div>
+
+            <div class="education-card ml-8 relative group opacity-0 translate-y-10 transition-all duration-700 ease-out delay-400">
+                <div class="absolute -left-[41px] top-1 w-5 h-5 bg-slate-300 dark:bg-slate-700 rounded-full border-4 border-white dark:border-gray-900 group-hover:bg-blue-600 transition-colors"></div>
+                
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 group-hover:shadow-md transition-all">
+                    <span class="text-sm font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest">2018 - 2019</span>
+                    <h4 class="text-xl font-bold mt-1 dark:text-white">Matriculation</h4>
+                    <p class="text-slate-600 dark:text-slate-400">Jai Vatika Public School, Barnala, Punjab (CBSE)</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script>
+    const observerOptions = {
+        threshold: 0.2
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-10');
+                entry.target.classList.add('opacity-100', 'translate-y-0');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.education-card').forEach(card => {
+        observer.observe(card);
+    });
+</script>
+
+    <section id="skills" class="py-24 bg-gray-50 dark:bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-16 text-center">Technical Arsenal</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition text-center group">
+                    <i class="fas fa-terminal text-4xl text-blue-600 group-hover:scale-110 transition"></i>
+                    <h3 class="mt-4 font-bold">C++</h3>
+                </div>
+                <div class="p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition text-center group">
+                    <i class="fab fa-python text-4xl text-blue-500 group-hover:scale-110 transition"></i>
+                    <h3 class="mt-4 font-bold">Python</h3>
+                </div>
+                <div class="p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition text-center group">
+                    <i class="fas fa-sitemap text-4xl text-purple-500 group-hover:scale-110 transition"></i>
+                    <h3 class="mt-4 font-bold">DSA</h3>
+                </div>
+                <div class="p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition text-center group">
+                    <i class="fas fa-database text-4xl text-indigo-500 group-hover:scale-110 transition"></i>
+                    <h3 class="mt-4 font-bold">SQL</h3>
+                </div>
+                <div class="p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition text-center group">
+                    <i class="fab fa-html5 text-4xl text-orange-500 group-hover:scale-110 transition"></i>
+                    <h3 class="mt-4 font-bold">HTML5</h3>
+                </div>
+
+                <div class="p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition text-center group">
+                    <i class="fab fa-css3-alt text-4xl text-blue-500 group-hover:scale-110 transition"></i>
+                    <h3 class="mt-4 font-bold">CSS3</h3>
+                </div>
+
+                <div class="p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition text-center group">
+                    <i class="fab fa-js text-4xl text-yellow-400 group-hover:scale-110 transition"></i>
+                    <h3 class="mt-4 font-bold">JavaScript</h3>
+                </div>
+                <div class="p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition text-center group">
+                    <i class="fab fa-react text-4xl text-cyan-400 group-hover:scale-110 transition"></i>
+                    <h3 class="mt-4 font-bold">React</h3>
+                </div>
+                
+                <div class="p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition text-center group">
+                    <i class="fab fa-github text-4xl text-slate-700 dark:text-slate-300 group-hover:scale-110 transition"></i>
+                    <h3 class="mt-4 font-bold">GitHub</h3>
+                </div>
+                <div class="p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-xl transition text-center group">
+    <i class="fab fa-aws text-4xl text-orange-500 group-hover:scale-110 transition"></i>
+    <h3 class="mt-4 font-bold">AWS</h3>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 bg-white dark:bg-gray-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-16 text-center">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- <div class="group relative overflow-hidden rounded-2xl bg-gray-100 dark:bg-gray-900 shadow-lg">
+                    <div class="p-8">
+                        <div class="text-blue-600 font-bold text-xs uppercase mb-2">Web Application</div>
+                        <h3 class="text-2xl font-bold mb-4">AI Study Assistant</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6">Built a platform using OpenAI API to summarize lecture notes and generate quizzes automatically.</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-blue-600 font-bold hover:underline">Code <i class="fab fa-github"></i></a>
+                            <a href="#" class="text-blue-600 font-bold hover:underline">Demo <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div> -->
+                <div class="group relative overflow-hidden rounded-2xl bg-gray-100 dark:bg-gray-900 shadow-lg">
+                    <div class="p-8">
+                        <div class="text-blue-600 font-bold text-xs uppercase mb-2">Web Application</div>
+                        <h3 class="text-2xl font-bold mb-4">EstateHub</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6">Developed a real estate platform to list, search, and manage property rentals and sales with secure user authentication.</p>
+                        <div class="flex space-x-4">
+                            <a href="https://github.com/bansaluttam1011/EstateHubFrontend"target="_blank"
+       rel="noopener noreferrer" class="text-blue-600 font-bold hover:underline">Code <i class="fab fa-github"></i></a>
+                            <a href="https://uttamville.netlify.app/" target="_blank"
+       rel="noopener noreferrer"class="text-blue-600 font-bold hover:underline">Demo <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl bg-gray-100 dark:bg-gray-900 shadow-lg">
+                    <div class="p-8">
+                        <div class="text-blue-600 font-bold text-xs uppercase mb-2">Web Application</div>
+                        <h3 class="text-2xl font-bold mb-4">GeM Consultors</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6">Designed and developed a consultancy website for GeM portal services, enabling client inquiries, service listings, and secure contact workflows.</p>
+                        <div class="flex space-x-4">
+                            <a href="https://github.com/basicbyub/GemConsulter"target="_blank"
+       rel="noopener noreferrer" class="text-blue-600 font-bold hover:underline">Code <i class="fab fa-github"></i></a>
+                            <a href="https://gemconsulters.netlify.app/" target="_blank"
+       rel="noopener noreferrer"class="text-blue-600 font-bold hover:underline">Demo <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- <div class="group relative overflow-hidden rounded-2xl bg-gray-100 dark:bg-gray-900 shadow-lg">
+                    <div class="p-8">
+                        <div class="text-blue-600 font-bold text-xs uppercase mb-2">System Design</div>
+                        <h3 class="text-2xl font-bold mb-4">Task Management System</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6">A distributed task tracker with real-time notifications using Redis and Socket.io.</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-blue-600 font-bold hover:underline">Code <i class="fab fa-github"></i></a>
+                            <a href="#" class="text-blue-600 font-bold hover:underline">Demo <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+<!--RESUME-->
+
+<section id="resume" class="py-24 bg-white dark:bg-gray-800">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold mb-8">Curriculum Vitae</h2>
+        <div class="bg-gray-50 dark:bg-gray-900 p-10 rounded-3xl border-2 border-dashed border-gray-200 dark:border-gray-700">
+            <i class="fas fa-file-pdf text-6xl text-red-500 mb-6"></i>
+            <h3 class="text-xl font-bold mb-2">Ready to dive deeper?</h3>
+            <p class="text-gray-600 dark:text-gray-400 mb-8">Download my full resume for a detailed look at my experience, education, and achievements.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="resume.pdf" target="_blank" class="flex items-center justify-center gap-2 bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-8 py-3 rounded-xl hover:bg-gray-300 dark:hover:bg-gray-600 transition">
+                    <i class="fas fa-eye"></i> View Resume
+                </a>
+                
+                <a href="resume.pdf" download="UttamBansal_Resume.pdf" class="flex items-center justify-center gap-2 bg-blue-600 text-white px-8 py-3 rounded-xl hover:bg-blue-700 transition shadow-lg shadow-blue-500/20">
+                    <i class="fas fa-download"></i> Download PDF
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="contact" class="py-24 bg-gray-50 dark:bg-gray-900">
+        <div class="max-w-xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Let's Connect</h2>
+            <p class="text-gray-600 dark:text-gray-400 mb-8">Currently open to Graduate Engineer roles and internships starting Summer 2026.</p>
+            <div class="flex flex-col space-y-4">
+                <a href="mailto:bansaluttam36@gmail.com" class="bg-blue-600 text-white px-6 py-4 rounded-xl font-bold hover:bg-blue-700 transition flex items-center justify-center space-x-2">
+                    <i class="fas fa-envelope"></i>
+                    <span>bansaluttam36</span>
+                </a>
+                <div class="flex justify-center space-x-6 pt-6 text-2xl">
+                    <a href="https://www.linkedin.com/in/uttam-bansal/" target="_blank" class="hover:text-blue-600 transition" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/bansaluttam1011" target="_blank" class="hover:text-blue-600 transition" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://leetcode.com/bansaluttam36/" target="_blank" class="hover:text-blue-600 transition" title="LeetCode"><i class="fas fa-code"></i></a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <footer class="py-8 text-center text-sm text-gray-500 border-t dark:border-gray-800">
+        Made with ❤️ by Uttam Bansal | 2026
+    </footer> -->
+    <footer class="py-10 text-center text-sm text-gray-500 dark:text-gray-400">
+  <p>© 2026 Uttam Bansal</p>
+  <p class="mt-2">Software Development Engineer | MERN | AWS</p>
+</footer>
+
+    <button id="scrollToTop" class="fixed bottom-8 right-8 p-4 rounded-full bg-blue-600 text-white shadow-2xl transition-all duration-300 translate-y-20 opacity-0 z-50 hover:bg-blue-700 hover:-translate-y-1">
+    <i class="fas fa-arrow-up"></i>
+</button>
+<script>
+  var typed = new Typed('#typed', {
+    strings: [
+      'Final Year CSE Student.', 
+      'Problem Solver.', 
+      'Software Engineer Aspirant.',
+      'Full-Stack Developer.'
+    ],
+    typeSpeed: 50,
+    backSpeed: 30,
+    backDelay: 2000,
+    loop: true,
+    cursorChar: '|',
+  });
+  const scrollBtn = document.getElementById("scrollToTop");
+
+// Show button when user scrolls down 400px
+window.onscroll = function() {
+    if (document.body.scrollTop > 400 || document.documentElement.scrollTop > 400) {
+        scrollBtn.classList.remove("translate-y-20", "opacity-0");
+        scrollBtn.classList.add("translate-y-0", "opacity-100");
+    } else {
+        scrollBtn.classList.remove("translate-y-0", "opacity-100");
+        scrollBtn.classList.add("translate-y-20", "opacity-0");
+    }
+};
+
+// Smooth scroll to top on click
+scrollBtn.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
+</body>
+</html>
